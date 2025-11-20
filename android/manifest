@@ -2,7 +2,7 @@
 # this is your module manifest and used by Titanium
 # during compilation, packaging, distribution, etc.
 #
-version: 2.1.1
+version: 3.0.0
 apiversion: 4
 architectures: arm64-v8a armeabi-v7a x86 x86_64
 description: ti-locationservices
@@ -15,4 +15,4 @@ name: ti-locationservices
 moduleid: ti.locationservices
 guid: 72cea878-520a-4d06-a0ae-ac8f944391f4
 platform: android
-minsdk: 9.0.0
+minsdk: 13.0.0
